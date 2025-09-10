@@ -1,0 +1,15 @@
+################################################################################
+# Automatically-generated file. Do not edit!
+################################################################################
+
+SHELL = cmd.exe
+
+# Each subdirectory must supply rules for building sources it contributes
+sfra/gui/source/%.obj: ../sfra/gui/source/%.c $(GEN_OPTS) | $(GEN_FILES) $(GEN_MISC_FILES)
+	@echo 'Building file: "$<"'
+	@echo 'Invoking: C2000 Compiler'
+	"E:/CCS10.2.0.00009_win64/ccs/tools/compiler/ti-cgt-c2000_20.2.2.LTS/bin/cl2000" -v28 -ml -mt --cla_support=cla1 --float_support=fpu32 --tmu_support=tmu0 --vcu_support=vcu2 --fp_mode=relaxed --include_path="E:/CCS10.2.0.00009_win64/ccs/tools/compiler/ti-cgt-c2000_20.2.2.LTS/include" --include_path="E:/dianlidianzi/SinglePhasePWMinverterFRAStudent/driverlib" --include_path="E:/dianlidianzi/SinglePhasePWMinverterFRAStudent/sfra/gui/include" --include_path="E:/dianlidianzi/SinglePhasePWMinverterFRAStudent/sfra/include" --include_path="E:/dianlidianzi/SinglePhasePWMinverterFRAStudent/headers/include" --include_path="E:/dianlidianzi/SinglePhasePWMinverterFRAStudent/common/include" --advice:performance=all --define=CPU1 --define=_LAUNCHXL_F28379D -g --diag_suppress=1311 --diag_warning=225 --display_error_number --abi=coffabi --preproc_with_compile --preproc_dependency="sfra/gui/source/$(basename $(<F)).d_raw" --obj_directory="sfra/gui/source" $(GEN_OPTS__FLAG) "$<"
+	@echo 'Finished building: "$<"'
+	@echo ' '
+
+
